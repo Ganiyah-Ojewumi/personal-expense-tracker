@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="heading-container">
+        <p class="heading">Personal Expense Tracker</p>
+      </div>
+      <div class="currency">
+        <span>Currency Selector</span>
+        <select id="currencySelect" class="currency-select" aria-label="Currency">
+          <option value="NGN">NGN (₦)</option>
+          <option value="USD">USD ($)</option>
+          <option value="GBP">GBP (£)</option>
+          <option value="EUR">EUR (€)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="parent-div">
+      <p id="rateStatus" class="rate-status"></p>
+      <form id="expenseForm" class="expense-form">
+        <div class="input-div">
+          <label for="descr">Description</label>
+          <input id="descr" placeholder="Description" />
+          <p id="descrError" class="error"></p>
+        </div>
+
+        <div class="input-div">
+          <label for="amount">Amount</label>
+          <input id="amount" type="number" placeholder="₦" />
+          <p id="amountError" class="error"></p>
+        </div>
+
+        <div class="input-div">
+          <label for="cat">Category</label>
+          <select id="cat">
+            <option value="food">Food</option>
+            <option value="transport">Transport</option>
+            <option value="bills">Bills</option>
+            <option value="entertainment">Entertainment</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="input-div">
+          <label for="date">Date</label>
+          <input id="date" type="date" class="date" />
+          <p id="dateError" class="error"></p>
+        </div>
+
+        <div class="submit-div">
+          <input
+            id="submit"
+            type="submit"
+            value="ADD EXPENSE"
+            class="submit-btn"
+          />
+        </div>
+      </form>
+
+      <div id="summary" class="summary"></div>
+      <div id="tableDiv" class="table-div"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
