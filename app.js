@@ -152,6 +152,7 @@ function displayExpenses() {
     newAmount.textContent = convertCurrency(currentExpense.amount);
     newCategory.textContent = currentExpense.category;
     newDate.textContent = currentExpense.date.split("-").reverse().join("-");
+
     editBtn.textContent = "EDIT";
     deleteBtn.textContent = "DELETE";
 
@@ -262,7 +263,7 @@ function displayExpenses() {
 
     let categoryBreakdown = "";
     for (let cat in categoryTotals) {
-      categoryBreakdown += `<p class="category-breakdown"><span class="category-div">${cat}</span> <span class="category-amount">${convertCurrency(categoryTotals[cat])}</span></p>`;
+      categoryBreakdown += `<p class="category-breakdown"><span class="category-div"><span class="badge badge-${cat}">${cat}</span></span> <span class="category-amount">${convertCurrency(categoryTotals[cat])}</span></p>`;
     }
 
     let emptyBreakdownText =

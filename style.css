@@ -105,10 +105,18 @@ select {
   display: flex;
   flex-direction: column;
   flex: 1;
+  min-width: 0;
+}
+
+.input-div input,
+.input-div select {
+  width: 100%;
+  min-width: 0;
 }
 
 .submit-div {
   display: flex;
+  flex-shrink: 0;
 }
 
 .submit-btn {
@@ -178,7 +186,7 @@ select {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 8px;
+  margin-bottom: 9px;
 }
 
 .category-div {
